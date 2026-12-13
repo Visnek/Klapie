@@ -21,6 +21,28 @@ Get the latest version under **[Releases](https://github.com/Visnek/Klapie/relea
 - **Mac:** `Klapie-<version>-Mac.zip` – unzip it and drag Klapie into Applications.
 - **Windows:** `Klapie-<version>-Setup.exe` – run the installer.
 
+### First launch: "Klapie can't be opened" / "Windows protected your PC"
+
+Klapie is a small independent app, so it is not signed with a paid Apple or Microsoft certificate yet. Your computer shows a warning the first time. Klapie is safe: you only have to allow it once.
+
+#### Mac
+1. Unzip the download and drag **Klapie** into **Applications**.
+2. Double-click Klapie. When macOS says it can't be opened, click **Done**.
+3. Open **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to Klapie. Enter your password.
+4. Click **Open**. You won't be asked again.
+
+On macOS 14 and older you can instead right-click Klapie › **Open** › **Open**.
+
+If macOS says Klapie is "damaged", open Terminal and run:
+
+    xattr -dr com.apple.quarantine /Applications/Klapie.app
+
+#### Windows
+1. If your browser blocks the download, click the three dots next to the file and choose **Keep**.
+2. Run **Klapie-Setup.exe**.
+3. When you see "Windows protected your PC", click **More info › Run anyway**.
+4. Click **Yes** when Windows asks about administrator access. Klapie needs it to read cards and drives directly.
+
 ## What Klapie does
 
 - **Offload** – copies cards and SSDs into your project and verifies every file.
